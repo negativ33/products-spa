@@ -1,0 +1,78 @@
+.form {
+  display: grid;
+  gap: 14px;
+  max-width: 620px;
+  padding: 20px;
+  border: 1px solid #dbe3f0;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.input {
+  height: 40px;
+  border: 1px solid #cfd8e3;
+  border-radius: 10px;
+  padding: 0 12px;
+  color: #111827;
+  background: #ffffff;
+  font: inherit;
+}
+
+.input:focus {
+  outline: 2px solid #9db6f7;
+  outline-offset: 1px;
+  border-color: #6f97f7;
+}
+
+.error {
+  color: #b42318;
+  font-size: 12px;
+}
+
+.actions {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.submitButton {
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  padding: 0 18px;
+  background: #1e3a8a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submitButton:hover {
+  background: #1e40af;
+}
+
+.cancelLink {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px solid #cdd6e4;
+  color: #334155;
+  text-decoration: none;
+  background: #f8fafc;
+}
+
+.cancelLink:hover {
+  background: #edf2f7;
+}

@@ -1,0 +1,26 @@
+.page {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+}
+
+.linkButton {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: #1e3a8a;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.linkButton:hover {
+  background: #1e40af;
+}
